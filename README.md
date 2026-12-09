@@ -4,7 +4,7 @@ Trabalho de **Desenvolvimento Web 2**: loja virtual de fantasias (adulto, infant
 
 | | |
 |---|---|
-| **Integrantes** | _preencher: Nome Sobrenome (RA)_ |
+| **Integrantes** | _João Pedro Coronas dos Santos_ |
 | **Repositório Git (público)** | <https://github.com/joaocoronas/mascarada-loja> |
 | **Endereço do sistema** | Não hospedado — apresentação feita pelo código-fonte (pode ser executado localmente, ver [Como executar](#-como-executar-localmente-opcional)) |
 | **Banco de dados** | [`database/mascarada.sql`](database/mascarada.sql) (MySQL / MariaDB) |
